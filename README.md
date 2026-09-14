@@ -1,6 +1,7 @@
 - Olá, eu sou o @Dudis23
-- eu gosto de criar jogos
-- e quero aprender mais na programação
+- eu gosto de linux
+- e estou aprendendo mais sobre programação
+- fazer o quê...
 
 
 <!---
